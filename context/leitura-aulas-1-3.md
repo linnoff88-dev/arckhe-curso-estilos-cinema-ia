@@ -1,6 +1,6 @@
-# Leitura simulada ê¢â¬â Estilos e CARCKHê IA, aulas 1ê¢â¬â3
+# Leitura simulada ê¢â¬â Estilos e CARCKHÉ IA, aulas 1ê¢â¬â3
 
-Data: 25/09/2026. Personas: Lara, 36, diretora de arte; Roberto, 58, anfitriêÂ£o de pousada, usuêÂ¡rio de celular e chat, sem programaêÂ§êÂ£o. MêÂ©todo TESTE-HUMANO.md da skill v6. Li AGENTS.md, context/overview.md, os trêÂªs registros pertinentes de aulas-editoriais.json, os seis têÂ³picos correspondentes de conteudo-base.json e os HTML montados. Vi as imagens nativas com view_image e as capturas 03, 04, 05, 06, 08 e 09 de cada aula em output/curso-estilos-cARCKHê-ia/mobile/, com 390 px.
+Data: 25/09/2026. Personas: Lara, 36, diretora de arte; Roberto, 58, anfitriêÂ£o de pousada, usuêÂ¡rio de celular e chat, sem programaêÂ§êÂ£o. MêÂ©todo TESTE-HUMANO.md da skill v6. Li AGENTS.md, context/overview.md, os trêÂªs registros pertinentes de aulas-editoriais.json, os seis têÂ³picos correspondentes de conteudo-base.json e os HTML montados. Vi as imagens nativas com view_image e as capturas 03, 04, 05, 06, 08 e 09 de cada aula em output/curso-estilos-cARCKHÉ-ia/mobile/, com 390 px.
 
 A revisêÂ£o êÂ© de compreensêÂ£o, coerêÂªncia e executabilidade, nêÂ£o auditoria de preêÂ§o/modelo em conta real. NêÂ£o gerei mêÂ­dia, nêÂ£o testei botêÂµes nem publiquei. Somente este relatêÂ³rio foi escrito. Notas nêÂ£o sêÂ£o resultado de teste com pessoas reais.
 

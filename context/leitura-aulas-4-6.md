@@ -1,8 +1,8 @@
-# Leitura simulada ê¢â¬â Estilos e CARCKHê, aulas 4ê¢â¬â6
+# Leitura simulada ê¢â¬â Estilos e CARCKHÉ, aulas 4ê¢â¬â6
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Lara, 36, diretora de arte**, familiarizada com linguagem visual; **Roberto, 58, anfitriêÂ£o de pousada**, usuêÂ¡rio de celular, WhatsApp e chat ocasional, iniciante em vêÂ­deo por IA. Intervalo simulado de 15 minutos. Este registro nêÂ£o representa um teste com pessoas reais.
 
-EvidêÂªncias lidas: `AGENTS.md`, `context/overview.md`, fontes completas das aulas 4ê¢â¬â6 em `context/aulas-editoriais.json` e têÂ³picos correspondentes em `context/conteudo-base.json`, HTML montado das trêÂªs aulas. Conferi tambêÂ©m fichas e passos das aulas 1ê¢â¬â3 para verificar referêÂªncias, imagens A/B e roteiro. Imagens abertas com `view_image` nas capturas reais de 390 px `output/curso-estilos-cARCKHê-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
+EvidêÂªncias lidas: `AGENTS.md`, `context/overview.md`, fontes completas das aulas 4ê¢â¬â6 em `context/aulas-editoriais.json` e têÂ³picos correspondentes em `context/conteudo-base.json`, HTML montado das trêÂªs aulas. Conferi tambêÂ©m fichas e passos das aulas 1ê¢â¬â3 para verificar referêÂªncias, imagens A/B e roteiro. Imagens abertas com `view_image` nas capturas reais de 390 px `output/curso-estilos-cARCKHÉ-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
 
 Limite: nêÂ£o acessei contas, nêÂ£o gerei vêÂ­deos, nêÂ£o medi tempo de execuêÂ§êÂ£o e nêÂ£o validei documentaêÂ§êÂ£o externa. A anêÂ¡lise verifica o percurso pedagêÂ³gico e suas dependêÂªncias, nêÂ£o comprova disponibilidade de recursos nem resultados reais das ferramentas.
 

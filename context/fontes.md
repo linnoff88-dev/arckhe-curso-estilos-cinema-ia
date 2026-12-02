@@ -2,7 +2,7 @@
 
 - ByteDance: Seedance 2.0: https://seed.bytedance.com/en/blog/seedance-2-0-official-launch
 - ByteDance: Seedance 2.5: https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
-- Higgsfield: CARCKHê Studio: https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cARCKHê-studio
+- Higgsfield: CARCKHÉ Studio: https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cARCKHÉ-studio
 - Higgsfield: Seedance: https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-seedance
 - Higgsfield: estrutura do pedido 2.5: https://higgsfield.ai/blog/seedance-2-5-prompting-guide
 - Higgsfield: estrutura do pedido 2.0: https://higgsfield.ai/blog/seedance-prompting-guide

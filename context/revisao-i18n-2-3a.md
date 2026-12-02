@@ -1,4 +1,4 @@
-# RevisêÂ£o simulada ê¢â¬â Estilos e CARCKHê
+# RevisêÂ£o simulada ê¢â¬â Estilos e CARCKHÉ
 
 Escopo traduzido: 200 entradas EN/ES de `source-2.json` e 100 entradas EN/ES de `source-3a.json`. O conteêÂºdo abrange a continuaêÂ§êÂ£o da aula 4, as aulas 5ê¢â¬â8 e a abertura da aula 9.
 
