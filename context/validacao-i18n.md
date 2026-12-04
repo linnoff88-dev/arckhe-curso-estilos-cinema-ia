@@ -10,6 +10,6 @@ Conteúdo 1.1.1; formato OSWork v6.2 preservado.
 - Planejadores interativos, quando presentes: campos de estado, persistência e exportação/importação por edição testados.
 - Revisão textual simulada nos relatórios revisao-i18n-*.md. Não houve teste com alunos externos.
 - Todos os testes de navegador bloquearam HTTP externo; fontes de fallback locais. Nenhuma API de tradução usada.
-- Capturas locais: /home/nmaldaner/projetos/output/cursos-v62-traducao/curso-estilos-cARCKHÉ-ia. A inspeção visual é registrada separadamente após abrir as capturas.
+- Capturas locais: /home/nmaldaner/projetos/output/cursos-v62-traducao/curso-estilos-cinema-ia. A inspeção visual é registrada separadamente após abrir as capturas.
 - Inspeção visual: EN aula5 celular e ES aula5 desktop sépia; títulos, imagens, quizzes e controles legíveis, sem sobreposição observada.
 - Patch 1.1.1: campos humanos de preenchimento traduzidos pelo Luna; static, auditorias EN/ES e navegador repetidos com sucesso. Motor permanece sem alteração.

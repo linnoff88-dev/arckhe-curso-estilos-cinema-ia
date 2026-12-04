@@ -1,4 +1,4 @@
-# Revisão simulada — Estilos e CARCKHÉ
+# Revisão simulada — Estilos e Cinema
 
 Escopo traduzido: 200 entradas EN/ES de `source-2.json` e 100 entradas EN/ES de `source-3a.json`. O conteúdo abrange a continuação da aula 4, as aulas 5–8 e a abertura da aula 9.
 
