@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Protocolo: `formato-curso-v6/references/TESTE-HUMANO.md`. Personas: **Lara, 36, diretora de arte**, familiarizada com linguagem visual; **Roberto, 58, anfitrião de pousada**, usuário de celular, WhatsApp e chat ocasional, iniciante em vídeo por IA. Intervalo simulado de 15 minutos. Este registro não representa um teste com pessoas reais.
 
-Evidências lidas: `AGENTS.md`, `context/overview.md`, fontes completas das aulas 4–6 em `context/aulas-editoriais.json` e tópicos correspondentes em `context/conteudo-base.json`, HTML montado das três aulas. Conferi também fichas e passos das aulas 1–3 para verificar referências, imagens A/B e roteiro. Imagens abertas com `view_image` nas capturas reais de 390 px `output/curso-estilos-cinema-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
+Evidências lidas: `AGENTS.md`, `context/overview.md`, fontes completas das aulas 4–6 em `context/aulas-editoriais.json` e tópicos correspondentes em `context/conteudo-base.json`, HTML montado das três aulas. Conferi também fichas e passos das aulas 1–3 para verificar referências, imagens A/B e roteiro. Imagens abertas com `view_image` nas capturas reais de 390 px `output/arckhe-curso-estilos-cinema-ia/mobile/aula-{4,5,6}/{02,03,04,05,06,08}.png`. Fontes e HTML concordam nos pontos revisados.
 
 Limite: não acessei contas, não gerei vídeos, não medi tempo de execução e não validei documentação externa. A análise verifica o percurso pedagógico e suas dependências, não comprova disponibilidade de recursos nem resultados reais das ferramentas.
 

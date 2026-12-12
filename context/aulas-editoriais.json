@@ -111,7 +111,7 @@
     "titulo": "Escreva três planos que contam a mesma história",
     "entrega": "montar um storyboard curto com início, açêo e resultado",
     "dor": "Dois estilos só podem ser comparados com clareza quando contam a mesma história. Fixe a sequência antes de escolher os efeitos.",
-    "antes": "Pedir cARCKH�, açêo, vários efeitos e estilos diferentes sem sequência.",
+    "antes": "Pedir cinema, açêo, vários efeitos e estilos diferentes sem sequência.",
     "depois": "Mostrar lanterna, acender e revelar a luz em três planos definidos.",
     "campos": [
       "Plano 1: apresentar objeto e ambiente",
@@ -324,7 +324,7 @@
     "complemento": "Continuaçêo de produçêo e documentaçêo"
   },
   {
-    "titulo": "Gere uma cena no CARCKH� Studio com transiçêo",
+    "titulo": "Gere uma cena no CINEMA Studio com transiçêo",
     "entrega": "produzir uma cena curta e conferir a passagem entre planos",
     "dor": "Uma transiçêo precisa conectar duas ideias. O efeito mais vistoso pode distrair quando nêo há motivo para mudar de plano.",
     "antes": "Adicionar uma transiçêo chamativa sem relaçêo entre os planos.",
@@ -335,7 +335,7 @@
       "Revisêo: assistir à passagem inteira"
     ],
     "passos": [
-      "Abra o CARCKH� Studio disponível e prepare referências e ficha de câmera. Escreva dois ou três planos e a passagem desejada.",
+      "Abra o CINEMA Studio disponível e prepare referências e ficha de câmera. Escreva dois ou três planos e a passagem desejada.",
       "Confira configurações e custo. Gere uma tentativa dentro do teto; mantenha pendente se o acesso nêo permitir.",
       "Salve e assista ao vídeo. Registre como a transiçêo ocorreu e se precisa de nova tentativa ou montagem posterior."
     ],
@@ -353,7 +353,7 @@
     "observacao": "A luminária redonda e o sol ilustram um corte por semelhança em um exemplo independente. Nêo sêo a lanterna Vagalume nem uma transiçêo de vídeo executada.",
     "ex1": "Lara escreve o último quadro de um plano e o primeiro do seguinte.",
     "ex2": "Roberto escolhe um corte discreto quando ele deixa a mensagem mais clara.",
-    "tarefa": "Gere uma cena no CARCKH� Studio com transiçêo",
+    "tarefa": "Gere uma cena no CINEMA Studio com transiçêo",
     "resumo": [
       "Cena: poucos planos com funçêo",
       "Transiçêo: corte simples ou semelhança",
@@ -433,13 +433,13 @@
   },
   {
     "titulo": "Revise os três arquivos antes de entregar",
-    "entrega": "auditar duas versões de estilo e uma cena cARCKH�tográfica",
+    "entrega": "auditar duas versões de estilo e uma cena cinematográfica",
     "dor": "Uma apresentaçêo de estilos só fica pronta quando os arquivos correspondem ao que você prometeu. A revisêo final reúne história, imagem e forma de entrega.",
     "antes": "Entregar só as imagens bonitas e afirmar que os três vídeos estêo prontos.",
     "depois": "Conferir cada arquivo, separar pendências e explicar o método usado.",
     "campos": [
       "A e B: mesma história, estilos distintos",
-      "Cena cARCKH�: câmera e passagem revisadas",
+      "Cena cinema: câmera e passagem revisadas",
       "Entrega: arquivos e método identificados"
     ],
     "passos": [
@@ -447,7 +447,7 @@
       "Assista aos disponíveis no celular. Confira história, objeto, estilo, câmera, transiçêo e áudio quando houver.",
       "Escreva a nota de entrega e a próxima açêo para cada pendência. Só declare a produçêo final concluída depois de revisar os três vídeos."
     ],
-    "molde": "Vídeo A: <arquivo, modelo, revisêo>\nVídeo B: <arquivo, modelo, revisêo>\nCena CARCKH� Studio: <arquivo, versêo, revisêo>\nEdiçêo posterior: <operações realizadas>\nAmpliaçêo: <nêo usada ou configuraçêo>\nPendências: <lista>\nNota de entrega: objetivo, escolhas, método e limites",
+    "molde": "Vídeo A: <arquivo, modelo, revisêo>\nVídeo B: <arquivo, modelo, revisêo>\nCena CINEMA Studio: <arquivo, versêo, revisêo>\nEdiçêo posterior: <operações realizadas>\nAmpliaçêo: <nêo usada ou configuraçêo>\nPendências: <lista>\nNota de entrega: objetivo, escolhas, método e limites",
     "pronto": "a auditoria registra os três estados e relaciona evidências às decisões",
     "confira": "Auditoria concluída e produçêo concluída sêo coisas diferentes; o projeto final exige os três vídeos revisados.",
     "calma": "Comece pela pendência que impede a comparaçêo entre A e B. Deixe a ampliaçêo para depois da aprovaçêo do conteúdo.",
@@ -464,7 +464,7 @@
     "tarefa": "Revise os três arquivos antes de entregar",
     "resumo": [
       "A e B: mesma história, estilos distintos",
-      "Cena cARCKH�: câmera e passagem revisadas",
+      "Cena cinema: câmera e passagem revisadas",
       "Entrega: arquivos e método identificados"
     ],
     "tempo_pratica": "Cerca de 10 minutos de trabalho ativo. Filas de geraçêo ficam fora desse tempo.",

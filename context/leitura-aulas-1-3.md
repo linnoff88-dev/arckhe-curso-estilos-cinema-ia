@@ -1,6 +1,6 @@
 # Leitura simulada — Estilos e Cinema IA, aulas 1–3
 
-Data: 25/09/2026. Personas: Lara, 36, diretora de arte; Roberto, 58, anfitrião de pousada, usuário de celular e chat, sem programação. Método TESTE-HUMANO.md da skill v6. Li AGENTS.md, context/overview.md, os três registros pertinentes de aulas-editoriais.json, os seis tópicos correspondentes de conteudo-base.json e os HTML montados. Vi as imagens nativas com view_image e as capturas 03, 04, 05, 06, 08 e 09 de cada aula em output/curso-estilos-cinema-ia/mobile/, com 390 px.
+Data: 25/09/2026. Personas: Lara, 36, diretora de arte; Roberto, 58, anfitrião de pousada, usuário de celular e chat, sem programação. Método TESTE-HUMANO.md da skill v6. Li AGENTS.md, context/overview.md, os três registros pertinentes de aulas-editoriais.json, os seis tópicos correspondentes de conteudo-base.json e os HTML montados. Vi as imagens nativas com view_image e as capturas 03, 04, 05, 06, 08 e 09 de cada aula em output/arckhe-curso-estilos-cinema-ia/mobile/, com 390 px.
 
 A revisão é de compreensão, coerência e executabilidade, não auditoria de preço/modelo em conta real. Não gerei mídia, não testei botões nem publiquei. Somente este relatório foi escrito. Notas não são resultado de teste com pessoas reais.
 

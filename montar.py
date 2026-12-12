@@ -47,7 +47,7 @@ for i,d in enumerate(lessons,1):
         if i==1 and j==1:
             prose=prose.replace('Referência', '<span class="gterm" data-def="Material que orienta uma escolha visual concreta.">Referência</span>',1)
         if i==7 and j==1:
-            prose += '<p><a href="https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cARCKH�-studio" target="_blank" rel="noopener">Abrir o guia oficial do CARCKH� Studio na Higgsfield</a>.</p>'
+            prose += '<p><a href="https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cinema-studio" target="_blank" rel="noopener">Abrir o guia oficial do CINEMA Studio na Higgsfield</a>.</p>'
         example=f'<p data-ex="{"diretora de arte" if j==1 else "anfitriêo de pousada"}">{esc(d["ex"+str(j)])}</p>'
         visual=(comparison(d,i) if j==1 else window(d)) + (extra_visual(i) if j==1 else '')
         steps.append(f'<section class="step" data-kind="fundamento"><h2><span class="n">{j}</span>{esc(t["title"])}</h2>{prose}{example}{visual}</section>')
@@ -76,10 +76,10 @@ for i,d in enumerate(lessons,1):
 <div class="pcodewrap"><button class="pcopy" type="button">copiar ficha</button><pre class="pcode">{esc(d['molde'])}</pre></div><ol class="psteps">{checklist}</ol><p class="pdone">Ao cumprir os passos, você consegue {esc(d['entrega'])}.</p></section>
 <div class="fecho"><div class="cola"><p class="k">Cola da aula</p><h3>{esc(d['titulo'])}</h3><ol>{cola}</ol></div><div class="next-action"><p class="nak">Seu próximo passo</p><p class="na-win">Você já tem critérios para {esc(d['entrega'])}.</p><p class="na-action">Guarde a entrega desta aula na pasta do projeto. Ela será usada na etapa seguinte.</p><p class="na-hook">Próximo passo: {esc(next_title)}</p></div></div>
 <details class="complementar"><summary>{esc(d.get("complemento", "Material complementar"))} · módulo {(i-1)//3+1}<small>Produçêo e cuidados para retomar depois da prática curta.</small></summary>{complement}</details>
-<nav class="lnav"><a href="#trilha">trilha</a><a class="next" href="{next_link}">{'próxima aula' if i<len(lessons) else 'rever a trilha'}</a></nav><p class="aula-pe">Aula {i} · Estilos e CARCKH� v6.2 · ARCKH� AI PRO</p></div>
+<nav class="lnav"><a href="#trilha">trilha</a><a class="next" href="{next_link}">{'próxima aula' if i<len(lessons) else 'rever a trilha'}</a></nav><p class="aula-pe">Aula {i} · Estilos e CINEMA v6.2 · ARCKH� AI PRO</p></div>
 <script type="application/json" id="cards-{i}">{json.dumps([{'front':a,'back':b} for a,b in d['cartoes']],ensure_ascii=False)}</script></section>'''
     (ROOT/f'aulas/aula-{i}.html').write_text(html)
 
-cfg={'id':'estilos-cARCKH�-ia-v62','titulo':'Estilos e CARCKH�: Seedance + Higgsfield v6.2','titulo_html':'Uma história, <em>duas linguagens</em>','curso_curto':'Estilos e CARCKH� v6.2','kicker':'Estilos e CARCKH� v6.2 · 3 módulos · 9 aulas','lead':'Organize referências, compare duas linguagens visuais e produza uma sequência curta com decisões de câmera verificáveis.','imagem_trilha':'assets/img/trilha.webp','alt_trilha':'Diretora de arte e anfitriêo planejam um filme de lanterna na floresta.','rodape':'Estilos e CARCKH� v6.2 · ARCKH� AI PRO · <a href="landing.html">sobre o curso</a>','landing':'landing.html','glossario':True,'modulos':[{'titulo':f'Módulo {i} · '+m['title'],'resumo':m['promise'],'aulas':list(range((i-1)*3+1,i*3+1))} for i,m in enumerate(base['modules'],1)]}
+cfg={'id':'estilos-cinema-ia-v62','titulo':'Estilos e CINEMA: Seedance + Higgsfield v6.2','titulo_html':'Uma história, <em>duas linguagens</em>','curso_curto':'Estilos e CINEMA v6.2','kicker':'Estilos e CINEMA v6.2 · 3 módulos · 9 aulas','lead':'Organize referências, compare duas linguagens visuais e produza uma sequência curta com decisões de câmera verificáveis.','imagem_trilha':'assets/img/trilha.webp','alt_trilha':'Diretora de arte e anfitriêo planejam um filme de lanterna na floresta.','rodape':'Estilos e CINEMA v6.2 · ARCKH� AI PRO · <a href="landing.html">sobre o curso</a>','landing':'landing.html','glossario':True,'modulos':[{'titulo':f'Módulo {i} · '+m['title'],'resumo':m['promise'],'aulas':list(range((i-1)*3+1,i*3+1))} for i,m in enumerate(base['modules'],1)]}
 (ROOT/'curso.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2)+'\n')
 subprocess.run([sys.executable,str(SKILL/'scripts/montar-curso.py'),str(ROOT)],check=True)

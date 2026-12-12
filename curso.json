@@ -1,13 +1,13 @@
 {
-  "id": "estilos-cARCKH�-ia-v62",
-  "titulo": "Estilos e CARCKH�: Seedance + Higgsfield v6.2",
+  "id": "estilos-cinema-ia-v62",
+  "titulo": "Estilos e CINEMA: Seedance + Higgsfield v6.2",
   "titulo_html": "Uma história, <em>duas linguagens</em>",
-  "curso_curto": "Estilos e CARCKH� v6.2",
-  "kicker": "Estilos e CARCKH� v6.2 · 3 módulos · 9 aulas",
+  "curso_curto": "Estilos e CINEMA v6.2",
+  "kicker": "Estilos e CINEMA v6.2 · 3 módulos · 9 aulas",
   "lead": "Organize referências, compare duas linguagens visuais e produza uma sequência curta com decisões de câmera verificáveis.",
   "imagem_trilha": "assets/img/trilha.webp",
   "alt_trilha": "Diretora de arte e anfitriêo planejam um filme de lanterna na floresta.",
-  "rodape": "Estilos e CARCKH� v6.2 · ARCKH� AI PRO · <a href=\"landing.html\">sobre o curso</a>",
+  "rodape": "Estilos e CINEMA v6.2 · ARCKH� AI PRO · <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "titulo": "Módulo 3 · Cena cARCKH�tográfica e entrega",
+      "titulo": "Módulo 3 · Cena cinematográfica e entrega",
       "resumo": "Gere uma cena com transiçêo, escolha alternativas por critério e revise o conjunto final.",
       "aulas": [
         7,

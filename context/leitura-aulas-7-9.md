@@ -2,7 +2,7 @@
 
 Data: 25/09/2026. Aplicação de `formato-curso-v6/references/TESTE-HUMANO.md`, com Lara, 36 anos, diretora de arte, e Roberto, 58 anos, anfitrião de pousada. Ambos leem no celular em um intervalo; Roberto usa chat básico e não tem experiência em editores de vídeo. É uma simulação crítica, não teste com pessoas reais nem execução em contas dos serviços.
 
-Evidências: AGENTS.md, context/overview.md, context/aulas-editoriais.json, context/conteudo-base.json, HTML das aulas 7–9 e suas seções `v-aula-N` em curso.html; ficha da aula 6. Inspeção visual por view_image das três imagens originais e capturas móveis 02, 04, 06 e 08 de cada aula em output/curso-estilos-cinema-ia/mobile. As capturas mostram texto legível, moldes que quebram linha e figuras sem cortes que impeçam entender o assunto. Esta rodada não certifica disponibilidade, créditos ou comportamento atual das contas externas.
+Evidências: AGENTS.md, context/overview.md, context/aulas-editoriais.json, context/conteudo-base.json, HTML das aulas 7–9 e suas seções `v-aula-N` em curso.html; ficha da aula 6. Inspeção visual por view_image das três imagens originais e capturas móveis 02, 04, 06 e 08 de cada aula em output/arckhe-curso-estilos-cinema-ia/mobile. As capturas mostram texto legível, moldes que quebram linha e figuras sem cortes que impeçam entender o assunto. Esta rodada não certifica disponibilidade, créditos ou comportamento atual das contas externas.
 
 ## Aula 7 — Gere uma cena no Cinema Studio com transição
 
